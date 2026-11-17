@@ -1,0 +1,9 @@
+flowchart LR
+    S[C/C++ source] --> P[Preprocessor]
+    P --> C[Compiler]
+    C --> A[Assembly]
+    A --> O[Assembler -> object file]
+    O --> L[Linker]
+    L --> E[Executable]
+    E --> OS[OS loader]
+    OS --> CPU[CPU executes machine instructions]

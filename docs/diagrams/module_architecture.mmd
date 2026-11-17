@@ -1,0 +1,28 @@
+flowchart TB
+    subgraph Python[Python implementations]
+        StructureAPI[structures.py] --> DS[ctk_structures: 13 modules]
+        AlgorithmAPI[algorithms.py] --> ALG[ctk_algorithms: 7 groups]
+    end
+
+    subgraph Native[Native implementations]
+        CH[c/include] --> CLIB[ctk_c_core static library]
+        CS[c/src] --> CLIB
+        CPPH[cpp/include] --> CPPLIB[ctk_cpp_core static library]
+        CPPS[cpp/src] --> CPPLIB
+        CLIB --> CT[C behavior tests]
+        CPPLIB --> CPPT[C++ behavior tests]
+    end
+
+    subgraph Other[Runtime and system modules]
+        JVM[Java classes] --> JTEST[Java behavior tests]
+        OS[POSIX threads and syscalls]
+        NET[TCP / UDP / HTTP]
+        ASM[x86-64 assembly]
+    end
+
+    DS --> PYTEST[pytest]
+    ALG --> PYTEST
+    NET --> PYTEST
+    CT --> CTEST[CTest]
+    CPPT --> CTEST
+    JTEST --> CTEST

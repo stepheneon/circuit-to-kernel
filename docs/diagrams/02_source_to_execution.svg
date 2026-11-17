@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Title: G Pages: 1 -->
+<svg width="1330pt" height="44pt"
+ viewBox="0.00 0.00 1330.00 44.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 40)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-40 1326,-40 1326,4 -4,4"/>
+<!-- C/C++ source -->
+<g id="node1" class="node">
+<title>C/C++ source</title>
+<path fill="none" stroke="black" d="M106,-36C106,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 106,0 106,0 112,0 118,-6 118,-12 118,-12 118,-24 118,-24 118,-30 112,-36 106,-36"/>
+<text text-anchor="middle" x="59" y="-14.3" font-family="Times,serif" font-size="14.00">C/C++ source</text>
+</g>
+<!-- Preprocessor -->
+<g id="node2" class="node">
+<title>Preprocessor</title>
+<path fill="none" stroke="black" d="M253,-36C253,-36 166,-36 166,-36 160,-36 154,-30 154,-24 154,-24 154,-12 154,-12 154,-6 160,0 166,0 166,0 253,0 253,0 259,0 265,-6 265,-12 265,-12 265,-24 265,-24 265,-30 259,-36 253,-36"/>
+<text text-anchor="middle" x="209.5" y="-14.3" font-family="Times,serif" font-size="14.00">Preprocessor</text>
+</g>
+<!-- C/C++ source&#45;&gt;Preprocessor -->
+<g id="edge1" class="edge">
+<title>C/C++ source&#45;&gt;Preprocessor</title>
+<path fill="none" stroke="black" d="M118.26,-18C126.58,-18 135.18,-18 143.62,-18"/>
+<polygon fill="black" stroke="black" points="143.8,-21.5 153.8,-18 143.8,-14.5 143.8,-21.5"/>
+</g>
+<!-- Compiler -->
+<g id="node3" class="node">
+<title>Compiler</title>
+<path fill="none" stroke="black" d="M371,-36C371,-36 313,-36 313,-36 307,-36 301,-30 301,-24 301,-24 301,-12 301,-12 301,-6 307,0 313,0 313,0 371,0 371,0 377,0 383,-6 383,-12 383,-12 383,-24 383,-24 383,-30 377,-36 371,-36"/>
+<text text-anchor="middle" x="342" y="-14.3" font-family="Times,serif" font-size="14.00">Compiler</text>
+</g>
+<!-- Preprocessor&#45;&gt;Compiler -->
+<g id="edge2" class="edge">
+<title>Preprocessor&#45;&gt;Compiler</title>
+<path fill="none" stroke="black" d="M265.09,-18C273.63,-18 282.42,-18 290.85,-18"/>
+<polygon fill="black" stroke="black" points="290.93,-21.5 300.93,-18 290.93,-14.5 290.93,-21.5"/>
+</g>
+<!-- Assembly -->
+<g id="node4" class="node">
+<title>Assembly</title>
+<path fill="none" stroke="black" d="M492,-36C492,-36 431,-36 431,-36 425,-36 419,-30 419,-24 419,-24 419,-12 419,-12 419,-6 425,0 431,0 431,0 492,0 492,0 498,0 504,-6 504,-12 504,-12 504,-24 504,-24 504,-30 498,-36 492,-36"/>
+<text text-anchor="middle" x="461.5" y="-14.3" font-family="Times,serif" font-size="14.00">Assembly</text>
+</g>
+<!-- Compiler&#45;&gt;Assembly -->
+<g id="edge3" class="edge">
+<title>Compiler&#45;&gt;Assembly</title>
+<path fill="none" stroke="black" d="M383.11,-18C391.42,-18 400.29,-18 408.95,-18"/>
+<polygon fill="black" stroke="black" points="408.97,-21.5 418.97,-18 408.97,-14.5 408.97,-21.5"/>
+</g>
+<!-- Assembler / object file -->
+<g id="node5" class="node">
+<title>Assembler / object file</title>
+<path fill="none" stroke="black" d="M703,-36C703,-36 552,-36 552,-36 546,-36 540,-30 540,-24 540,-24 540,-12 540,-12 540,-6 546,0 552,0 552,0 703,0 703,0 709,0 715,-6 715,-12 715,-12 715,-24 715,-24 715,-30 709,-36 703,-36"/>
+<text text-anchor="middle" x="627.5" y="-14.3" font-family="Times,serif" font-size="14.00">Assembler / object file</text>
+</g>
+<!-- Assembly&#45;&gt;Assembler / object file -->
+<g id="edge4" class="edge">
+<title>Assembly&#45;&gt;Assembler / object file</title>
+<path fill="none" stroke="black" d="M504.31,-18C512.24,-18 520.83,-18 529.67,-18"/>
+<polygon fill="black" stroke="black" points="529.72,-21.5 539.72,-18 529.72,-14.5 529.72,-21.5"/>
+</g>
+<!-- Linker -->
+<g id="node6" class="node">
+<title>Linker</title>
+<path fill="none" stroke="black" d="M801,-36C801,-36 763,-36 763,-36 757,-36 751,-30 751,-24 751,-24 751,-12 751,-12 751,-6 757,0 763,0 763,0 801,0 801,0 807,0 813,-6 813,-12 813,-12 813,-24 813,-24 813,-30 807,-36 801,-36"/>
+<text text-anchor="middle" x="782" y="-14.3" font-family="Times,serif" font-size="14.00">Linker</text>
+</g>
+<!-- Assembler / object file&#45;&gt;Linker -->
+<g id="edge5" class="edge">
+<title>Assembler / object file&#45;&gt;Linker</title>
+<path fill="none" stroke="black" d="M715.44,-18C724.28,-18 732.92,-18 740.88,-18"/>
+<polygon fill="black" stroke="black" points="740.91,-21.5 750.91,-18 740.91,-14.5 740.91,-21.5"/>
+</g>
+<!-- Executable -->
+<g id="node7" class="node">
+<title>Executable</title>
+<path fill="none" stroke="black" d="M933,-36C933,-36 861,-36 861,-36 855,-36 849,-30 849,-24 849,-24 849,-12 849,-12 849,-6 855,0 861,0 861,0 933,0 933,0 939,0 945,-6 945,-12 945,-12 945,-24 945,-24 945,-30 939,-36 933,-36"/>
+<text text-anchor="middle" x="897" y="-14.3" font-family="Times,serif" font-size="14.00">Executable</text>
+</g>
+<!-- Linker&#45;&gt;Executable -->
+<g id="edge6" class="edge">
+<title>Linker&#45;&gt;Executable</title>
+<path fill="none" stroke="black" d="M813.28,-18C821.08,-18 829.74,-18 838.43,-18"/>
+<polygon fill="black" stroke="black" points="838.6,-21.5 848.6,-18 838.6,-14.5 838.6,-21.5"/>
+</g>
+<!-- OS loader -->
+<g id="node8" class="node">
+<title>OS loader</title>
+<path fill="none" stroke="black" d="M1056,-36C1056,-36 993,-36 993,-36 987,-36 981,-30 981,-24 981,-24 981,-12 981,-12 981,-6 987,0 993,0 993,0 1056,0 1056,0 1062,0 1068,-6 1068,-12 1068,-12 1068,-24 1068,-24 1068,-30 1062,-36 1056,-36"/>
+<text text-anchor="middle" x="1024.5" y="-14.3" font-family="Times,serif" font-size="14.00">OS loader</text>
+</g>
+<!-- Executable&#45;&gt;OS loader -->
+<g id="edge7" class="edge">
+<title>Executable&#45;&gt;OS loader</title>
+<path fill="none" stroke="black" d="M945.09,-18C953.4,-18 962.09,-18 970.55,-18"/>
+<polygon fill="black" stroke="black" points="970.7,-21.5 980.7,-18 970.7,-14.5 970.7,-21.5"/>
+</g>
+<!-- CPU executes machine code -->
+<g id="node9" class="node">
+<title>CPU executes machine code</title>
+<path fill="none" stroke="black" d="M1310,-36C1310,-36 1116,-36 1116,-36 1110,-36 1104,-30 1104,-24 1104,-24 1104,-12 1104,-12 1104,-6 1110,0 1116,0 1116,0 1310,0 1310,0 1316,0 1322,-6 1322,-12 1322,-12 1322,-24 1322,-24 1322,-30 1316,-36 1310,-36"/>
+<text text-anchor="middle" x="1213" y="-14.3" font-family="Times,serif" font-size="14.00">CPU executes machine code</text>
+</g>
+<!-- OS loader&#45;&gt;CPU executes machine code -->
+<g id="edge8" class="edge">
+<title>OS loader&#45;&gt;CPU executes machine code</title>
+<path fill="none" stroke="black" d="M1068.29,-18C1076.18,-18 1084.76,-18 1093.67,-18"/>
+<polygon fill="black" stroke="black" points="1093.85,-21.5 1103.85,-18 1093.85,-14.5 1093.85,-21.5"/>
+</g>
+</g>
+</svg>

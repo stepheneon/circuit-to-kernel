@@ -1,0 +1,10 @@
+sequenceDiagram
+    participant Client
+    participant DNS
+    participant Server
+    Client->>DNS: Resolve hostname
+    DNS-->>Client: IP address
+    Client->>Server: TCP connection
+    Client->>Server: HTTP request
+    Server-->>Client: HTTP response
+    Client->>Server: TCP close

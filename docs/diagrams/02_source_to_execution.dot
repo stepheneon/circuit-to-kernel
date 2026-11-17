@@ -1,0 +1,2 @@
+digraph G {rankdir=LR; node [shape=box, style="rounded"];
+"C/C++ source" -> Preprocessor -> Compiler -> Assembly -> "Assembler / object file" -> Linker -> Executable -> "OS loader" -> "CPU executes machine code"; }

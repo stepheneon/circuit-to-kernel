@@ -1,0 +1,49 @@
+name: Verify
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install package and tests
+        run: python -m pip install -e '.[test]'
+      - name: Verify imports
+        run: python -c 'from structures import DynamicArray; from algorithms import quicksort; assert quicksort([3, 1, 2]) == [1, 2, 3]'
+      - name: Run Python tests
+        run: python -m pytest -q
+
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        build_type: [Debug, Release]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Configure
+        run: cmake -S . -B build/${{ matrix.build_type }} -DCMAKE_BUILD_TYPE=${{ matrix.build_type }}
+      - name: Build
+        run: cmake --build build/${{ matrix.build_type }} --parallel 2
+      - name: CTest
+        run: ctest --test-dir build/${{ matrix.build_type }} --output-on-failure
+      - name: Native and network integration
+        if: matrix.build_type == 'Release'
+        run: |
+          bash tests/test_native.sh
+          bash tests/test_networking.sh
