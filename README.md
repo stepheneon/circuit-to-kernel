@@ -53,7 +53,7 @@ The repository's module organization and interface boundaries are documented in 
 ```text
 circuit-to-kernel/
 ├── src/
-│   ├── ctk_algorithms/       # Algorithm implementations
+│   ├── ctk_algorithms/      # Algorithm implementations
 │   ├── ctk_structures/      # Data-structure implementations
 │   ├── algorithms.py        # Public algorithm import surface
 │   └── structures.py        # Public data-structure import surface
